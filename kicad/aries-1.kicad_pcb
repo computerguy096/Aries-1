@@ -6581,7 +6581,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/4e286bdc-0fec-46b0-829f-643b079d084e")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -7867,7 +7867,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/b1fdba8c-468e-4f5a-8597-9524e6c93b7d")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.33 -1.33)
@@ -8367,7 +8367,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/273a4d88-839f-40ca-9274-bb8626ac1301")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -8502,7 +8502,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/af04c299-1b12-4b3a-90fd-5648c8eba61d")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -10293,7 +10293,7 @@
 		)
 		(path "/2825ab01-a08e-42a1-bda5-8330a57da8a3")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 14.08 49.59)
@@ -12502,7 +12502,7 @@
 		(property ki_fp_filters "TO?92*")
 		(path "/5b0667ed-0f93-4cc6-bad5-14a22c74c75b")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 -1.56)
@@ -16790,7 +16790,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/cfcdf5e2-be20-44f9-9cde-d02712679e0f")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -17643,7 +17643,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/cb61f067-85e0-4532-85a9-60dfb306f44a")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -17855,7 +17855,7 @@
 		)
 		(path "/a072c3ef-26df-4b8c-b2f8-2b4fb65d2524")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1 -2.15)
@@ -18191,7 +18191,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/42493a7f-7e75-42ee-8aca-0cc9bd5dc700")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.33 -1.33)
@@ -21288,7 +21288,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/0918686d-9824-4bd9-b966-537639a3a212")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -22961,7 +22961,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/785cd040-106f-42a7-bc59-c7eb5f8c816b")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -23814,7 +23814,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b92cd70b-3559-44ce-8333-4e6f6b54bbc0")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -24027,7 +24027,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2cb829fe-46fd-41d8-9bb4-ba93fce54cc2")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -24987,7 +24987,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/66e3a8c7-35c0-4a1e-94f7-ed295ba7158e")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -25610,7 +25610,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c8ce4f2c-25e7-4832-bbc2-2d118d1ebed3")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -29906,7 +29906,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/22c2de04-8976-42a2-a9fa-072638ce9412")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -31124,7 +31124,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/83cefa76-d1bb-4b1f-aeaa-4e3945e68973")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -33284,7 +33284,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/8baec7e6-2e52-443f-9170-148abddc570d")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -34666,7 +34666,7 @@
 		(property ki_fp_filters "*Mini?Fit*2x10*Vertical* *Mini?Fit*2x10*Horizontal*")
 		(path "/e25a393c-d56c-494c-a125-fafe1942aa0b")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 7.855 40.01)
@@ -39214,7 +39214,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0ed9fe31-b3b4-4e90-9837-85906cda7b8e")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -40667,7 +40667,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/1d785541-c592-4f2e-87a7-9f094ec84800")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 1.36)
@@ -40880,7 +40880,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/53d5ae9b-9fb8-4117-9f05-9d061cc9db98")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -43439,7 +43439,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/4e6ab2d1-6e48-48f5-9ca0-05dc2abc3d65")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 1.36)
@@ -45352,7 +45352,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f66a2e16-2b6b-4806-9eeb-f8a5e2b2b2a5")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -49154,7 +49154,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/32751eb9-7009-4f49-9b03-d5c8365ad452")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -50829,7 +50829,7 @@
 		(property ki_fp_filters "TO?92*")
 		(path "/cb38948a-a03e-4993-8ce9-f8da46c1e35f")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 -1.56)
@@ -51769,7 +51769,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c7ad478d-dd2c-4bed-8b3b-67c61f6df6c1")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -53101,7 +53101,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7ae5cb36-de1e-463b-8217-92bc9fe97905")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -54006,7 +54006,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/229cf33c-224b-4241-8389-27319d41da70")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -54780,7 +54780,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/71c16a68-3c30-4a70-93fa-972122b5b24a")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 1.36)
@@ -55702,7 +55702,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/77b05819-3c96-43d9-9c66-7b4cb8ba6930")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -55915,7 +55915,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e16b95fd-5bf1-4517-989a-beced8ab5e47")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -56127,7 +56127,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/53fc3afd-b864-4fa1-b187-3cc4077db7c1")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -56474,7 +56474,7 @@
 		(property ki_fp_filters "TO?92*")
 		(path "/23f2affb-b2c2-4932-80bd-879705644803")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 -1.56)
@@ -59892,7 +59892,7 @@
 		(property ki_fp_filters "DIP?14*")
 		(path "/b9dba2b7-fe2e-4d09-a4af-8dcb1f002afa")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 -4.435)
@@ -60257,7 +60257,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0346e9c3-2e35-4a38-8449-996b08d5bc55")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -61109,7 +61109,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/53d025a8-ff4a-4ecb-a746-ca796ff82627")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -61602,7 +61602,7 @@
 		)
 		(path "/d50efddc-f2bf-461e-90e6-e3612de1d016")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 6.46 8.95)
@@ -62643,7 +62643,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/54aa1c80-bc06-4dfa-a707-ed4d4717f230")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -65826,7 +65826,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/151e79d2-e8e5-4ca3-9c42-4fda414baa99")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -66307,7 +66307,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/1221cb81-7d76-4143-90c3-f1f1dc7d720c")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -68155,7 +68155,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/fb73139f-8499-483b-a951-f3e06b86bae3")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -71316,7 +71316,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/87025e84-90df-4fa9-9244-6b505225acba")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -74480,7 +74480,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7694fb00-3c20-4be3-b4ae-026370356126")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -76140,7 +76140,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/b2d05533-5af8-4811-99f9-ac7c800b0588")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.33 -1.33)
@@ -76407,7 +76407,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/04997718-9e8f-4b7f-8ddc-d2f9124bdd97")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -78818,7 +78818,7 @@
 		(property ki_fp_filters "DIP*W15.24mm* PLCC*")
 		(path "/535a440e-3bc0-4b6c-816a-f967efc6882e")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 14.08 -1.33)
@@ -84201,7 +84201,7 @@
 		(property ki_fp_filters "DIP?20*")
 		(path "/dc8a838a-dbab-4ffd-8d93-fe8b6e5ac311")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.3 -6.53)
@@ -84638,7 +84638,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/adf57e98-5a5e-458f-8559-23b7e3419c5a")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -85544,7 +85544,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/868cd4f1-9e97-4ee3-8276-996ae7357610")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -88119,7 +88119,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/5e99c617-c8e2-49cb-bccb-009e08b1492c")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 3.87 -1.33)
@@ -90789,7 +90789,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/0e59ecfc-4454-40f8-9687-30004f81ed36")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.33 -1.33)
@@ -91056,7 +91056,7 @@
 		(property ki_fp_filters "Crystal*")
 		(path "/aee47331-c947-431b-aede-64ada7497b89")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.28 1.8)
@@ -91373,7 +91373,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/ceb71882-4991-4c7f-a073-6cd9ab6a2193")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -91584,7 +91584,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/cd9c52dc-4ced-4735-8629-b8db45766312")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.33 -1.33)
@@ -91877,7 +91877,7 @@
 		(property ki_fp_filters "D*DO?35*")
 		(path "/691231fe-aa94-4a0c-a1b4-a5e0c2b81999")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1 -0.96)
@@ -95977,7 +95977,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/cc246736-a466-412f-a7e9-937072cc58ff")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -96192,7 +96192,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/44543b53-53bc-413b-83b9-42902ebe780f")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -96327,7 +96327,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b358c4e9-a305-41ba-bbae-f947bb1d7c93")
 		(sheetname "Root")
-		(sheetfile "UMC-AT.kicad_sch")
+		(sheetfile "aries-1.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)

@@ -2248,7 +2248,7 @@
 			(uuid "ed80c0ac-91bc-488c-920e-ca5b7eaa9993")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U1")
 					(unit 6)
@@ -2351,7 +2351,7 @@
 			(uuid "ffad34ea-e24b-48db-9cb7-5795f86eff65")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U1")
 					(unit 3)
@@ -2417,7 +2417,7 @@
 			(uuid "be777a27-464e-4669-b4d5-19405888c6d7")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "#PWR0102")
 					(unit 1)
@@ -2521,7 +2521,7 @@
 			(uuid "6cb92d14-fffd-443b-b732-ae9e28aa9db5")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U19")
 					(unit 3)
@@ -2625,7 +2625,7 @@
 			(uuid "a1657fd7-2759-413b-ae3d-8fa5e7abf7ca")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U19")
 					(unit 1)
@@ -2728,7 +2728,7 @@
 			(uuid "0db51fb5-69b0-44b0-bee1-45095fa41b12")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U1")
 					(unit 5)
@@ -2832,7 +2832,7 @@
 			(uuid "a7ff9b33-f140-4d0a-a875-1185bd10e709")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U19")
 					(unit 2)
@@ -2898,7 +2898,7 @@
 			(uuid "ffe018a6-c24f-4705-ad02-6344521846a4")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "#PWR0101")
 					(unit 1)
@@ -2964,7 +2964,7 @@
 			(uuid "96b7574d-8ce4-4963-a8e5-63c66b4a1598")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "#PWR099")
 					(unit 1)
@@ -3068,7 +3068,7 @@
 			(uuid "ab68dde3-cc22-4fe7-ac8a-5b2d1dd7830a")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U19")
 					(unit 4)
@@ -3134,7 +3134,7 @@
 			(uuid "f800090f-a8a4-40f6-9d84-0f392a2de2fc")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "#PWR0100")
 					(unit 1)
@@ -3239,7 +3239,7 @@
 			(uuid "cf8f3132-514b-4d0d-880f-62a40f609694")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U1")
 					(unit 7)
@@ -3342,7 +3342,7 @@
 			(uuid "d420de8b-dd27-4d9d-8add-78ef7cb920de")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U1")
 					(unit 4)
@@ -3447,7 +3447,7 @@
 			(uuid "beaeb427-2b52-43eb-908d-4a7dd88dd8e0")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "U19")
 					(unit 5)
@@ -3516,7 +3516,7 @@
 			(uuid "1c902582-4386-41ee-ae46-56410bcdc2d0")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "C23")
 					(unit 1)
@@ -3582,7 +3582,7 @@
 			(uuid "83c9dd16-93ce-4bd3-809d-7f5707d3aa4e")
 		)
 		(instances
-			(project "UMC-AT"
+			(project "aries-1"
 				(path "/8a423866-17be-4bb7-8f6b-62409ace38ce/d5061000-e7cb-402e-bcc9-711ae55c12d7"
 					(reference "#PWR098")
 					(unit 1)
